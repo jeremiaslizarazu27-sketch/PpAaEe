@@ -1,0 +1,221 @@
+/* === RESET GENERAL === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* === VARIABLES DE COLOR === */
+:root {
+    --verde: #4CAF50;
+    --verde-oscuro: #2e7d32;
+    --blanco: #fdfdfd;
+    --gris: #1f1f1f;
+    --negro: #0c0c0c;
+}
+
+/* === ESTILOS GENERALES === */
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: var(--negro);
+    color: var(--blanco);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+/* === ENCABEZADO === */
+header {
+    background: linear-gradient(135deg, var(--verde-oscuro), var(--verde));
+    text-align: center;
+    padding: 70px 20px;
+    color: var(--blanco);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+header h1 {
+    font-size: 3em;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+header p {
+    font-size: 1.2em;
+    max-width: 700px;
+    margin: auto;
+    opacity: 0.9;
+}
+
+/* === SECCIONES === */
+main {
+    padding: 40px 10%;
+}
+
+section {
+    background-color: var(--gris);
+    margin-bottom: 50px;
+    border-radius: 15px;
+    padding: 25px 30px;
+    border-left: 6px solid var(--verde);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+section h2 {
+    color: var(--verde);
+    font-size: 1.8em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid var(--verde);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* === PÁRRAFOS === */
+p {
+    text-indent: 35px;
+    margin-bottom: 10px;
+    text-align: justify;
+    opacity: 0.9;
+}
+
+/* === LISTAS === */
+ul {
+    list-style: none;
+    padding-left: 20px;
+}
+
+li {
+    margin: 8px 0;
+    position: relative;
+    padding-left: 25px;
+}
+
+li::before {
+    content: "🍃";
+    position: absolute;
+    left: 0;
+    color: var(--verde);
+}
+
+/* === VIDEO === */
+video {
+    display: block;
+    margin: 25px auto;
+    border-radius: 12px;
+    border: 3px solid var(--verde);
+    max-width: 90%;
+    box-shadow: 0 0 15px rgba(76, 175, 80, 0.3);
+    transition: transform 0.3s ease;
+}
+
+video:hover {
+    transform: scale(1.03);
+}
+
+/* === EQUIPO === */
+#equipo ul li {
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+#equipo ul li::before {
+    content: "👩‍💻";
+    margin-right: 10px;
+}
+
+/* === PIE === */
+footer {
+    background-color: var(--gris);
+    text-align: center;
+    padding: 20px;
+    color: #ccc;
+    border-top: 2px solid var(--verde);
+}
+
+/* === BOTÓN === */
+button#modo {
+    background-color: var(--verde);
+    color: var(--blanco);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button#modo:hover {
+    background-color: var(--verde-oscuro);
+}
+
+/* === BUSCADOR DE RECETAS === */
+#buscador {
+  background-color: var(--gris);
+  border-left: 5px solid var(--verde);
+  padding: 25px;
+  border-radius: 10px;
+  margin-top: 50px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+#buscador h2 {
+  color: var(--verde);
+  font-size: 1.8em;
+  margin-bottom: 10px;
+}
+
+#buscador p {
+  color: #ccc;
+  margin-bottom: 20px;
+  font-size: 1.05em;
+}
+
+#buscador input {
+  width: 70%;
+  max-width: 400px;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 1em;
+  margin-right: 8px;
+}
+
+#buscador button {
+  background-color: var(--verde);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#buscador button:hover {
+  background-color: var(--verde-oscuro);
+}
+
+#resultado {
+  list-style: none;
+  margin-top: 25px;
+  padding-left: 0;
+  text-align: left;
+  display: inline-block;
+}
+
+#resultado li {
+  background-color: rgba(255,255,255,0.05);
+  margin: 5px 0;
+  padding: 10px 15px;
+  border-radius: 6px;
+  border-left: 4px solid var(--verde);
+  transition: background 0.3s;
+}
+
+#resultado li:hover {
+  background-color: rgba(255,255,255,0.1);
+}

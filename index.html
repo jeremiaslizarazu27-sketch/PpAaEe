@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto PAE - Tu asistente de recetas inteligentes</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <div style="text-align: right;">
+      <a href="galeria.html"><button id="modo">Ir a Galeria</button></a>
+    </div>
+    <div style="text-align: right;">
+      <a href="contacto.html"><button id="modo">Ir a contacto</button></a>
+    </div>
+        <h1>Proyecto PAE</h1>
+        <p>Tu asistente inteligente que crea recetas con lo que ya tienes en casa 🍳</p>
+    </header>
+
+    <main>
+        <section id="resumen">
+            <h2>Resumen del proyecto</h2>
+            <p>
+                Chef en Casa es una aplicación móvil que permite generar recetas personalizadas
+                según los ingredientes disponibles en el hogar. Nació como un proyecto académico
+                del Instituto de Educación Superior N.° 6039 – Aguaray, desarrollado por los alumnos
+                <strong>[Tu nombre y el de tus compañeros]</strong> bajo la guía del profesor <strong>[Nombre del docente]</strong>.
+            </p>
+        </section>
+
+        <section id="problema">
+            <h2>Problema</h2>
+            <p>
+                Muchas personas desperdician alimentos o no saben qué cocinar con lo que tienen en casa.
+                Además, no cuentan con tiempo o conocimientos culinarios para planificar comidas equilibradas y variadas.
+            </p>
+        </section>
+
+        <section id="solucion">
+            <h2>Solución</h2>
+            <p>
+                Chef en Casa ofrece una solución práctica e inteligente: el usuario ingresa los ingredientes disponibles
+                y la app genera recetas posibles, ordenadas por dificultad y tiempo de preparación.
+            </p>
+        </section>
+
+        <section id="caracteristicas">
+            <h2>Características principales</h2>
+            <ul>
+                <li>✔ Generador automático de recetas.</li>
+                <li>✔ Filtrado por tipo de comida (desayuno, almuerzo, cena, postres, etc.).</li>
+                <li>✔ Modo ahorro: recetas con menor costo y desperdicio mínimo.</li>
+                <li>✔ Perfil personal con historial de recetas favoritas.</li>
+                <li>✔ Integración con IA para sugerir combinaciones nuevas.</li>
+            </ul>
+        </section>
+
+        <section id="publico">
+            <h2>Público objetivo</h2>
+            <p>
+                Dirigido a estudiantes, familias y cualquier persona que desee comer bien aprovechando lo que tiene en su cocina.
+            </p>
+        </section>
+
+        <section id="video">
+            <h2>Demostración</h2>
+            <video src="Vídeo sin título ‐ Hecho con Clipchamp.mp4" controls poster="img/portada-video.jpg" width="80%"></video>
+        </section>
+
+        <section id="equipo">
+            <h2>Equipo de desarrollo</h2>
+            <ul>
+                <li>👩‍💻 jeremias Lizarazu – Desarrollo de Software</li>
+                <li>👩‍💻 Alejandro Climet – Documentacion y Análisis</li>
+                <li>👨‍💻 Daniel Farias – Diseño de Interfaz</i>
+                <li>👩‍💻 Federico Urzagaste – Programacion y Pruebas</li>
+            </ul>
+        </section>
+    </main>
+    <section id="buscador">
+  <h2>¿Qué tenés en casa?</h2>
+  <p>Escribí los ingredientes que tenés y descubrí recetas posibles.</p>
+
+  <input type="text" id="ingrediente" placeholder="Ej: arroz, huevo, tomate">
+  <button id="buscar">Buscar recetas</button>
+
+  <ul id="resultado"></ul>
+</section>
+
+
+
+<script src="index.js"></script>
+
+    <footer>
+        <p>© 2025 - Chef en Casa | Proyecto Académico IES N°6039 - Aguaray</p>
+    </footer>
+</body>
+</html>

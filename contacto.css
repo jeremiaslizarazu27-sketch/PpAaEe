@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+:root {
+  --verde: #4CAF50;
+  --verde-oscuro: #2e7d32;
+  --blanco: #fdfdfd;
+  --gris: #1f1f1f;
+  --negro: #0c0c0c;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--negro);
+  color: var(--blanco);
+  line-height: 1.7;
+}
+header {
+  background: linear-gradient(135deg, var(--verde-oscuro), var(--verde));
+  text-align: center;
+  padding: 70px 20px;
+  color: var(--blanco);
+}
+main {
+  padding: 40px 10%;
+  max-width: 600px;
+  margin: auto;
+}
+form {
+  background-color: var(--gris);
+  padding: 25px;
+  border-radius: 15px;
+  border-left: 6px solid var(--verde);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+label {
+  font-weight: bold;
+  color: var(--blanco);
+}
+input, textarea {
+  background-color: #2b2b2b;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  color: #fff;
+  font-size: 1em;
+}
+input:focus, textarea:focus {
+  outline: 2px solid var(--verde);
+}
+button#modo {
+  background-color: var(--verde);
+  color: var(--blanco);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+button#modo:hover {
+  background-color: var(--verde-oscuro);
+}
+footer {
+  background-color: var(--gris);
+  text-align: center;
+  padding: 20px;
+  color: #ccc;
+  border-top: 2px solid var(--verde);
+  margin-top: 40px;
+}
